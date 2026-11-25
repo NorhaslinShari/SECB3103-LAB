@@ -3,6 +3,7 @@ from Bio import Entrez
 from Bio import SeqIO
 from Bio.SeqUtils.ProtParam import ProteinAnalysis
 
+
 def retrieve_data(id):
     Entrez.email = "norhaslinshari05@gmail.com"
     handle = Entrez.efetch(db='protein', id=id, rettype='fasta', retmode='text')
@@ -50,3 +51,6 @@ if retrieve:
             st.write("Isoelectric Point:", str(pi))
     else: 
         st.warning('Please enter Uniprot ID')
+
+
+
