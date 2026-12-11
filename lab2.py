@@ -20,7 +20,7 @@ def retrieve_data(id):
     handle = Entrez.efetch(db="protein", id=id, rettype="fasta", retmode="text")
     record = SeqIO.read(handle, "fasta")
     return record
-
+ 
 
 def get_basic_analysis(sequence):
     seq_analysis = ProteinAnalysis(str(sequence))
