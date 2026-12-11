@@ -272,7 +272,7 @@ def render_task5_page():
         "rather than network degree alone. Two reasons this relationship may not hold in general are: (1) **functional "
         "redundancy and paralogy/isoforms**, where related family members or alternative pathways compensate for a protein "
         "even if sequence divergence occurs; and (2) **bias and incompleteness in PPI/orthologue sampling**, because "
-        "STRING interaction density reflects study bias and high-confidence thresholds (`>= 0.7`), while filtering to 21 "
+        "STRING interaction density reflects study bias and high-confidence thresholds (>= 0.7), while filtering to 21 "
         "proteins and specific species can exclude key partners or alter apparent connectivity."
     )
 
