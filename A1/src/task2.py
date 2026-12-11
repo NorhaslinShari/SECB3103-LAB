@@ -9,7 +9,7 @@ import pandas as pd
 MATCH = 2
 MISMATCH = -1
 GAP = -2
-
+ 
 
 def pairwise_align(seq1, seq2):
     """
