@@ -264,7 +264,7 @@ def render_task5_page():
     st.pyplot(fig2)
 
     st.markdown(
-        "**Biological Interpretation (≤ 200 words):**\n"
+        "**Biological Interpretation :**\n"
         "In this 21-protein GSK3B interaction sub-network, higher network centrality does not automatically guarantee "
         "substantially higher sequence conservation across orthologues—Spearman correlations across the five centralities are "
         "weak to moderate and depend on which centrality metric is examined. While core signalling proteins like GSK3B and "
