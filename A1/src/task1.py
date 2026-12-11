@@ -22,7 +22,7 @@ ALLOWED_SPECIES = {
 SPECIES_IDS = {
     "Homo sapiens": 9606,
     "Mus musculus": 10090,
-    "Rattus norvegicus": 10116,
+    "Rattus norvegicus": 10116, 
     "Bos taurus": 9913,
     "Gallus gallus": 9031,
     "Xenopus laevis": 8355,
