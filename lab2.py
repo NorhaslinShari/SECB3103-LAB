@@ -268,4 +268,4 @@ elif page == "Pairwise Alignment":
             st.warning("Please enter both sequences.")
 
 else:
-    render_task5_page()
+    render_task5_page() 
