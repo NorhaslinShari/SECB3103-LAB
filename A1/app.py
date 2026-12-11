@@ -22,8 +22,8 @@ for path in (A1_DIR, SRC_DIR):
     if path not in sys.path:
         sys.path.insert(0, path)
 
-from task2 import build_msa, column_entropy, conservation_score, extract_sequences, sp_score
-from task3 import generate_network, get_centralities
+from src.task2 import build_msa, column_entropy, conservation_score, extract_sequences, sp_score
+from src.task3 import generate_network, get_centralities
 
 MAX_LOG2_20 = math.log2(20)
 SEED_PROTEIN = "GSK3B"
