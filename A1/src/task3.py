@@ -7,7 +7,7 @@ import pandas as pd
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 PROJECT_DIR = os.path.join(BASE_DIR, "..")
 
-
+ 
 def generate_network(dataframe, all_proteins=None):
     """
     Build and return a NetworkX Graph from a STRING interaction DataFrame.
