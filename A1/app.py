@@ -130,9 +130,9 @@ def compute_family_msa(protein_name):
 
 
 def render_task5_page():
-    st.title("Are Well-Connected Proteins Well Conserved?")
+    st.title("A1: Are Well-Connected Proteins Well Conserved?")
     st.caption(
-        "SECB3103 Assignment 1 — PPI Network Centrality vs. Sequence Conservation"
+        "SECB3103 Assignment 1 — Norhaslin Shari (A24CS0149)"
     )
 
     st.success(
@@ -157,7 +157,7 @@ def render_task5_page():
         f"Proteins: `{meta['proteins_file']}` | Partner snapshot: `{meta['partner_file']}`"
     )
     if proteins:
-        st.write("**Selected 21 Proteins **", ", ".join(proteins))
+        st.write("**Selected 21 Proteins:**", ", ".join(proteins))
 
     with st.expander("View Retrieved STRING Sub-Network Interaction Table (score >= 0.7)"):
         if not network_df.empty:
